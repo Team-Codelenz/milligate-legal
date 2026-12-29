@@ -97,72 +97,74 @@
 
 <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: October 2026</p>
-
-    <p>This Privacy Policy applies specifically to the <strong>Milligate</strong> mobile app (available for
-        iOS and Android) and explains what data the app collects, how it is used, and who it is shared with.
-        Milligate is operated by Team CodeLenz, a cooperation of self-employed individuals based in Austria.</p>
-
-    <h2>1. Who is responsible</h2>
-    <p>The party responsible for processing personal data in connection with Milligate is Team CodeLenz,
-        reachable at <a href="mailto:office@team-codelenz.at">office@team-codelenz.at</a>.</p>
-
-    <h2>2. What data we process</h2>
-    <p>Depending on how you use Milligate, we process the following categories of data:</p>
+    <p class="updated">Last updated: December 2026 · <a href="#de">Deutsch</a></p>
+    <p>This English version is provided for convenience only. In case of any discrepancy, the German version shall prevail.</p>
+    <h2>1. Controller</h2>
+    <p>The controller responsible for processing personal data in connection with the Milligate platform (app for ticket buyers and web app for organizers) is Eren Ketan, sole proprietor, Albert-Schöpf-Straße 76, 4020 Linz, Austria, reachable at ketaneren@gmail.com.</p>
+    <h2>2. General</h2>
+    <p>We process personal data only to the extent necessary to provide the app, sell tickets, process payments and comply with legal obligations. Depending on the processing, the legal bases are the performance of a contract (Art. 6(1)(b) GDPR), legal obligations (Art. 6(1)(c) GDPR) and, for age verification, your explicit consent (Art. 9(2)(a) GDPR).</p>
+    <h2>3. What data we process</h2>
+    <p>Name and email address (account), payment data (processed exclusively by Stripe, not stored by us), ticket and order data, push notification device tokens and, for age-restricted events, additional age verification data.</p>
+    <p>Location: Only if you allow it, the app determines your approximate location to show distances to venues and to sort events near you. This calculation takes place exclusively on your device; your location is not transmitted to us or stored by us.</p>
+    <p>Offline tickets: So that your tickets can be displayed without an internet connection, the app stores the most recently loaded ticket list (including QR codes) in encrypted form on your device. This data is removed from the device when you log out or delete your account.</p>
+    <p>Support: If you contact us or send a bug report from the app, we process your message and your email address in order to answer you.</p>
+    <p>The app contains no advertising and does not track you across other apps or websites.</p>
+    <h2>4. Processors and recipients</h2>
     <ul>
-        <li><strong>Account and profile data:</strong> your email address and password (stored encrypted)
-            when you register and log in, used to manage your user account.</li>
-        <li><strong>Tickets and orders:</strong> tickets you purchase, selected seats or parking spots, your
-            order history, and the QR codes generated for entry.</li>
-        <li><strong>Payment data:</strong> payments are processed by our payment provider, Stripe (see
-            section 4). Milligate itself never stores full card details — these are handled exclusively by
-            Stripe.</li>
-        <li><strong>Location data:</strong> with your permission, the app uses your device location to show
-            the distance to an event venue and directions on the map. This data is not stored permanently
-            and is not shared with third parties.</li>
-        <li><strong>Camera access:</strong> the app uses your device camera locally, only to scan QR-code
-            tickets at entry. No photos or videos are taken or stored.</li>
-        <li><strong>Push notifications:</strong> through Firebase Cloud Messaging (Google) we may send you
-            optional notifications, e.g. about your events or tickets. This requires processing a device
-            token.</li>
-        <li><strong>Advertising and advertising identifier:</strong> Milligate shows ads via Google AdMob.
-            This may use your device's advertising identifier to show you more relevant ads. On iOS we ask
-            for your consent via Apple's App Tracking Transparency framework.</li>
-        <li><strong>Technical data:</strong> device and app information (e.g. app version, operating system)
-            required for troubleshooting and the secure operation of the app.</li>
+        <li>The organizer of the event — receives the order data required for admission and settlement.</li>
+        <li>Supabase (database, authentication, storage, server functions) — processing in Ireland (EU).</li>
+        <li>Stripe (payment processing) — via Stripe Payments Europe Ltd., Ireland (EU).</li>
+        <li>Didit (age verification) — processes special categories of personal data on the basis of your explicit consent, solely for the purpose of age verification.</li>
+        <li>Firebase Cloud Messaging (Google) — delivery of push notifications, safeguarded by Google's Standard Contractual Clauses.</li>
+        <li>An email service provider — sends confirmations and support messages.</li>
+        <li>Apple Wallet or Google Wallet — only if you add a ticket to your wallet yourself.</li>
     </ul>
-
-    <h2>3. Purpose of processing</h2>
-    <p>We process this data to provide the app's core functionality: account management, ticket purchase and
-        management, QR-code entry control, directions to the venue, keeping the app secure and functional,
-        and — where you have consented — showing relevant advertising.</p>
-
-    <h2>4. Sharing with third parties</h2>
-    <p>To provide the app, we work with the following service providers, who process data as our processors
-        or within their own area of responsibility:</p>
+    <p>We share your data only for the purposes stated here. All recipients are obliged to protect it at least to the standard described in this privacy policy.</p>
+    <h2>5. Age verification</h2>
+    <p>For age-restricted events, our partner Didit processes facial and/or ID document data solely for this purpose. Didit automatically deletes this data after one month at the latest. If you delete your account, the associated verification record is additionally actively deleted at Didit.</p>
+    <h2>6. Retention period</h2>
+    <p>Pure preference and device data (e.g. push tokens) is deleted immediately when you delete your account. Ticket, order and billing data is subject to the seven-year statutory retention obligation (Section 132 BAO) and is not deleted when you delete your account, but separated from your person (anonymised).</p>
+    <h2>7. International data transfers</h2>
+    <p>Our core infrastructure (Supabase) and payment processing (Stripe) run within the EU (Ireland). Firebase/Google processes data globally, safeguarded by the Google Data Processing Terms and Standard Contractual Clauses.</p>
+    <h2>8. Your rights</h2>
+    <p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection. You can delete your account and the associated data yourself at any time under "Settings → Delete account". You can request a copy of your stored data under "Settings → Export my data". For any requests, contact us at ketaneren@gmail.com. You also have the right to lodge a complaint with the Austrian Data Protection Authority (dsb.gv.at).</p>
+    <h2>9. Changes to this privacy policy</h2>
+    <p>We reserve the right to amend this privacy policy as needed. The current version is available in the app at any time.</p>
+    <h1 id="de" lang="de" style="margin-top:64px">Datenschutzerklärung</h1>
+    <p class="updated">Stand: Dezember 2026</p>
+    <div lang="de">
+    <h2>1. Verantwortlicher</h2>
+    <p>Verantwortlich für die Verarbeitung personenbezogener Daten im Rahmen der Plattform Milligate (App für Ticketkäufer und Webapp für Veranstalter) ist Eren Ketan, Einzelunternehmer, Albert-Schöpf-Straße 76, 4020 Linz, erreichbar unter ketaneren@gmail.com.</p>
+    <h2>2. Allgemeines</h2>
+    <p>Wir verarbeiten personenbezogene Daten nur, soweit dies für die Bereitstellung der App, den Ticketverkauf, die Zahlungsabwicklung und die Erfüllung gesetzlicher Pflichten erforderlich ist. Rechtsgrundlagen sind je nach Verarbeitung die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO), gesetzliche Pflichten (Art. 6 Abs. 1 lit. c DSGVO) sowie, bei der Altersverifikation, deine ausdrückliche Einwilligung (Art. 9 Abs. 2 lit. a DSGVO).</p>
+    <h2>3. Welche Daten wir verarbeiten</h2>
+    <p>Name und E-Mail-Adresse (Account), Zahlungsdaten (verarbeitet ausschließlich durch Stripe, nicht durch uns gespeichert), Ticket- und Bestelldaten, Push-Benachrichtigungs-Gerätetoken sowie bei alterslimitierten Events zusätzlich Altersverifikationsdaten.</p>
+    <p>Standort: Nur wenn du es erlaubst, ermittelt die App deinen ungefähren Standort, um dir Entfernungen zu Veranstaltungsorten anzuzeigen und Events in deiner Nähe zu sortieren. Die Berechnung erfolgt ausschließlich auf deinem Gerät; dein Standort wird nicht an uns übermittelt und nicht von uns gespeichert.</p>
+    <p>Offline-Tickets: Damit deine Tickets auch ohne Internetverbindung angezeigt werden können, speichert die App die zuletzt geladene Ticketliste (inklusive QR-Codes) verschlüsselt auf deinem Gerät. Diese Daten werden beim Abmelden und bei der Kontolöschung vom Gerät entfernt.</p>
+    <p>Support: Wenn du uns kontaktierst oder in der App einen Fehler meldest, verarbeiten wir deine Nachricht und deine E-Mail-Adresse, um dir zu antworten.</p>
+    <p>Die App enthält keine Werbung und verfolgt dich nicht über andere Apps oder Websites hinweg.</p>
+    <h2>4. Auftragsverarbeiter und Empfänger</h2>
     <ul>
-        <li><strong>Supabase:</strong> hosting of our database and user management (account, ticket, and
-            event data).</li>
-        <li><strong>Stripe:</strong> processing of payments (credit card, Apple Pay, Google Pay).</li>
-        <li><strong>Google (Firebase, AdMob):</strong> push notifications and the display of advertising.</li>
+        <li>Veranstalter des jeweiligen Events — erhält die für Einlass und Abrechnung nötigen Bestelldaten.</li>
+        <li>Supabase (Datenbank, Authentifizierung, Speicher, Server-Funktionen) — Verarbeitung in Irland (EU).</li>
+        <li>Stripe (Zahlungsabwicklung) — über Stripe Payments Europe Ltd., Irland (EU).</li>
+        <li>Didit (Altersverifikation) — verarbeitet besondere Kategorien personenbezogener Daten auf Grundlage deiner ausdrücklichen Einwilligung, ausschließlich zum Zweck der Altersverifikation.</li>
+        <li>Firebase Cloud Messaging (Google) — Zustellung von Push-Benachrichtigungen, abgesichert über Googles Standardvertragsklauseln.</li>
+        <li>E-Mail-Dienstleister — Versand von Bestätigungen und Support-Nachrichten.</li>
+        <li>Apple Wallet oder Google Wallet — nur wenn du ein Ticket selbst hinzufügst.</li>
     </ul>
-    <p>We do not share your data with any third party beyond these service providers, unless required by
-        law.</p>
-
-    <h2>5. Data retention</h2>
-    <p>We store your data for as long as your account exists, or as long as necessary for the purposes
-        described above, in particular as proof of purchased tickets. Upon request, we delete your account
-        and the associated data, unless legal retention obligations require otherwise.</p>
-
-    <h2>6. Your rights</h2>
-    <p>You have the right to request information about the data we hold about you, to request correction or
-        deletion, to restrict processing, and to object to processing. You can also revoke location, camera,
-        and notification permissions at any time in your device settings. Please contact us at the email
-        address above to exercise these rights.</p>
-
-    <h2>7. Changes to this Privacy Policy</h2>
-    <p>We reserve the right to update this Privacy Policy as needed, for example if Milligate's feature set
-        changes. The current version is always available at this page.</p>
+    <p>Wir geben deine Daten nur für die hier genannten Zwecke weiter. Alle Empfänger sind verpflichtet, sie mindestens nach dem Standard dieser Datenschutzerklärung zu schützen.</p>
+    <h2>5. Altersverifikation</h2>
+    <p>Bei Events mit Alterslimit verarbeitet unser Partner Didit ausschließlich zu diesem Zweck Gesichts- und/oder Ausweisdaten. Diese Daten werden bei Didit nach spätestens einem Monat automatisch gelöscht. Löschst du dein Konto, wird der zugehörige Verifizierungs-Datensatz zusätzlich aktiv bei Didit gelöscht.</p>
+    <h2>6. Speicherdauer</h2>
+    <p>Reine Präferenz- und Gerätedaten (z. B. Push-Token) löschen wir sofort bei Kontolöschung. Ticket-/Bestell- und Abrechnungsdaten unterliegen der siebenjährigen gesetzlichen Aufbewahrungspflicht (§ 132 BAO) und werden bei einer Kontolöschung nicht gelöscht, sondern von deiner Person getrennt (anonymisiert).</p>
+    <h2>7. Internationale Datenübermittlung</h2>
+    <p>Unsere zentrale Infrastruktur (Supabase) und die Zahlungsabwicklung (Stripe) laufen innerhalb der EU (Irland). Firebase/Google verarbeitet Daten global, abgesichert durch die Google Data Processing Terms und Standardvertragsklauseln.</p>
+    <h2>8. Deine Rechte</h2>
+    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Du kannst dein Konto und die zugehörigen Daten jederzeit selbst löschen: unter „Einstellungen → Konto löschen". Eine Kopie deiner gespeicherten Daten kannst du unter „Einstellungen → Meine Daten exportieren" anfordern. Für Anliegen kontaktiere uns unter ketaneren@gmail.com. Du hast zudem das Recht, dich bei der österreichischen Datenschutzbehörde (dsb.gv.at) zu beschweren.</p>
+    <h2>9. Änderungen dieser Datenschutzerklärung</h2>
+    <p>Wir behalten uns vor, diese Datenschutzerklärung bei Bedarf anzupassen. Die aktuelle Version ist jederzeit in der App abrufbar.</p>
+    </div>
 </div>
 
 <footer>
